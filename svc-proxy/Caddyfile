@@ -14,5 +14,5 @@ immich.svc.nixonsu.com {
 }
 
 ha.svc.nixonsu.com {
-  reverse_proxy {env.HA_IP_ADDRESS}:8123
+	reverse_proxy {env.HA_IP_ADDRESS}:8123
 }
