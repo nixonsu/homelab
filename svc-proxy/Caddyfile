@@ -12,3 +12,7 @@ breadbook.svc.nixonsu.com {
 immich.svc.nixonsu.com {
 	reverse_proxy localhost:2283
 }
+
+ha.svc.nixonsu.com {
+  reverse_proxy {env.HA_IP_ADDRESS}:8123
+}
